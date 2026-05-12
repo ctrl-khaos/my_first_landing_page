@@ -1,0 +1,38 @@
+body {
+    border: 5px solid red;
+}
+
+div {border: 1px solid red;}
+
+.header {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.introduction {
+    display: flex;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-cards {
+    display: flex;
+}
+
+.quote {
+    display: flex;
+    flex-direction: column;
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: space-between;
+}

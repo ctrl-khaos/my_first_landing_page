@@ -4,17 +4,11 @@ body {
 
 div {border: 1px solid red;}
 
-.header {
+header {
     display: flex;
-    flex-direction: column;
 }
 
-.nav {
-    display: flex;
-    justify-content: space-between;
-}
-
-.introduction {
+.hero {
     display: flex;
 }
 
@@ -27,12 +21,18 @@ div {border: 1px solid red;}
     display: flex;
 }
 
-.quote {
-    display: flex;
-    flex-direction: column;
+.call-to-action {
+display: flex;
 }
 
-.call-to-action {
-    display: flex;
-    justify-content: space-between;
+.box {
+    border: 1px solid black;
+    width: 50px;
+    height: 50px;
+}
+
+.img-box {
+    border: 1px solid black;
+    width: 400px;
+    height: 200px;
 }

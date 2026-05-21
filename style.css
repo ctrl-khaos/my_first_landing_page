@@ -1,38 +1,152 @@
-body {
-    border: 5px solid red;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-div {border: 1px solid red;}
+body {
+  font-family: "Roboto", sans-serif;
+}
 
 header {
-    display: flex;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #1f2937;
+  color: #f9faf8;
+
+  .logo {
+    font-size: 24px;
+  }
+}
+
+ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+
+  a {
+    text-decoration: none;
+    color: #f9faf8;
+  }
 }
 
 .hero {
+  display: flex;
+  padding: 64px 30px;
+  background-color: #1f2937;
+  color: #f9faf8;
+  gap: 32px;
+  align-items: center;
+
+  .text-box {
     display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 6px;
+
+    h1 {
+      font-size: 48px;
+      font-weight: 900;
+    }
+
+    p {
+      font-size: 16px;
+      color: #e5e7eb;
+    }
+
+    button {
+      background-color: #3882f6;
+      color: #f9faf8;
+      border: none;
+      border-radius: 5px;
+      padding: 4px 6px;
+      width: 80px;
+    }
+  }
+
+  .image {
+    display: flex;
+    flex: 1;
+    height: 200px;
+  }
+
+  .img-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    width: 100%;
+    height: 100%;
+    background-color: #9ca2ad;
+    color: #f9faf8;
+  }
 }
 
 .information {
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  padding: 32px 30px 54px 30px;
+
+  .heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h2 {
+      font-size: 36px;
+      font-weight: 900;
+    }
+  }
+
+  .info-cards {
+    display: flex;
+    gap: 32px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card {
     display: flex;
     flex-direction: column;
+    gap: 6px;
+    margin: 10px;
+    font-size: 14px;
+    width: 130px;
+    justify-content: center;
+    align-items: center;
+  }
 }
 
-.info-cards {
+.quote {
+  display: flex;
+  flex-direction: column;
+  background-color: #e5e7eb;
+
+  .author {
     display: flex;
+    justify-content: flex-end;
+  }
 }
 
 .call-to-action {
-display: flex;
+  display: flex;
+  gap: 16px;
+  padding: 16px;
 }
 
 .box {
-    border: 1px solid black;
-    width: 50px;
-    height: 50px;
+  border: 2px solid #3882f6;
+  width: 125px;
+  height: 125px;
+  border-radius: 20px;
 }
 
-.img-box {
-    border: 1px solid black;
-    width: 400px;
-    height: 200px;
+footer {
+  background-color: #1f2937;
+  padding: 10px;
 }
